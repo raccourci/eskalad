@@ -240,8 +240,13 @@ event | Nom | Valeur
 -------------------------- | --- | ------
 hawwwai_playlist_sheet_booking | Clic bouton "réserver" de la fiche | ```Nom de la fiche + Identifiant de fiche```
 hawwwai_playlist_sheet_click | Clic sur la fiche | ```Nom de la fiche + Identifiant de fiche```
+hawwwai_sheet_reveal_phone | Affichage numéro de téléphone (clic bouton "Appeler" de la fiche, ouvre la modale) | ```Type de contact + numéro de téléphone```
+hawwwai_sheet_copy_phone | Copie numéro de téléphone (bouton "Copier le numéro" de la modale) | ```Type de contact + numéro de téléphone```
+hawwwai_sheet_call_phone | Appel numéro de téléphone (bouton "Appeler" de la modale) | ```Type de contact + numéro de téléphone```
 hawwwai_playlist_filter_click | Clic sur un filtre | ```Nom de la facette + Valeur sélectionnée```
 hawwwai_playlist_pagination_click | Clic sur la pagination | ```Numéro de la page```
+
+Les événements téléphone gardent le préfixe `hawwwai_sheet_`, comme sur une fiche SIT. `hawwwai_sheet_copy_phone` n'est émis que par la playlist.
 
 :warning: `hawwwai_playlist_pagination_click` n'est plus émis depuis le passage aux listings v2 : sa remise en place est prévue.
 
