@@ -240,7 +240,7 @@ event | Nom | Valeur
 -------------------------- | --- | ------
 hawwwai_playlist_sheet_booking | Clic bouton "réserver" de la fiche | ```Nom de la fiche + Identifiant de fiche```
 hawwwai_playlist_sheet_click | Clic sur la fiche | ```Nom de la fiche + Identifiant de fiche```
-hawwwai_sheet_reveal_phone | Affichage numéro de téléphone (clic bouton "Appeler" de la fiche, ouvre la modale) | ```Type de contact + numéro de téléphone```
+hawwwai_sheet_reveal_phone | Clic numéro de téléphone (clic bouton "Appeler" de la fiche, ouvre la modale) | ```Type de contact + numéro de téléphone```
 hawwwai_sheet_copy_phone | Copie numéro de téléphone (bouton "Copier le numéro" de la modale) | ```Type de contact + numéro de téléphone```
 hawwwai_sheet_call_phone | Appel numéro de téléphone (bouton "Appeler" de la modale) | ```Type de contact + numéro de téléphone```
 hawwwai_playlist_filter_click | Clic sur un filtre | ```Nom de la facette + Valeur sélectionnée```
